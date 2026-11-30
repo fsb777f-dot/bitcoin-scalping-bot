@@ -1,1 +1,0 @@
-export const name="Bollinger Reversal";export default c=>{const m=c.average,u=m+2*c.sd,l=m-2*c.sd;return c.last<l?"BUY":c.last>u?"SELL":"WAIT"};
